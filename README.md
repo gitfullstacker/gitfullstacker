@@ -20,7 +20,8 @@ I love taking messy, manual processes and turning them into clean APIs and autom
 
 - 🤖 Building **RAG pipelines** with LangChain, vector databases, and **Amazon Bedrock**
 - ⚡ Shipping **serverless APIs** with FastAPI, AWS Lambda, and API Gateway
-- 🧱 Designing services in **.NET 8 / ASP.NET Core** and **Node.js**
+- 🧱 Designing services in **.NET 8 / ASP.NET Core**, **Node.js**, and **PHP / Laravel**
+- 🌐 Building and customizing **WordPress** sites, themes, and plugins
 - 🎨 Crafting slick front ends with **React, Next.js, and React Native**
 - 🧪 Big believer in **automated testing, observability, and LLM evaluation**, so what ships keeps working
 
@@ -46,6 +47,7 @@ I love taking messy, manual processes and turning them into clean APIs and autom
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **⚙️ Backend & APIs**
@@ -55,6 +57,8 @@ I love taking messy, manual processes and turning them into clean APIs and autom
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF5733?style=for-the-badge&logo=swagger&logoColor=white)
 
 **🎨 Frontend & Mobile**
