@@ -1,82 +1,123 @@
 <div align="center">
 
-# 👋 Hi, Are you looking for a development partner?
-### Senior Full-Stack Engineer | Technical Leader
+# Hey there, I'm a Senior Software Engineer 👋
 
-I'm a seasoned developer with over **10 years of professional experience** building sophisticated web and mobile applications, from concept to deployment.
+### Full-Stack & AI Engineering · Python · .NET · React · AWS · GenAI
 
-My strength lies in architecting **complete, scalable digital products** that drive real business value.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=10+years+of+shipping+production+software;Building+APIs+that+scale+to+20K%2B+daily+transactions;RAG+pipelines+%7C+LangChain+%7C+Amazon+Bedrock;Turning+manual+workflows+into+automation" alt="Typing SVG" />
+</p>
 
 </div>
 
 ---
 
-## 🛠️ Core Skills & Tech Stack
+## 🧑‍💻 About Me
+
+I'm a **Senior Software Engineer with 10 years of experience** building web, mobile, and backend software, and lately I've been going deep on **Python services, cloud-native apps, and generative AI**.
+
+I love taking messy, manual processes and turning them into clean APIs and automated workflows that actually move the needle. That means things like **cutting turnaround time by 38%** and building systems that handle **20,000+ transactions a day** without breaking a sweat.
+
+- 🤖 Building **RAG pipelines** with LangChain, vector databases, and **Amazon Bedrock**
+- ⚡ Shipping **serverless APIs** with FastAPI, AWS Lambda, and API Gateway
+- 🧱 Designing services in **.NET 8 / ASP.NET Core** and **Node.js**
+- 🎨 Crafting slick front ends with **React, Next.js, and React Native**
+- 🧪 Big believer in **automated testing, observability, and LLM evaluation**, so what ships keeps working
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+**🤖 AI & LLM Engineering**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Vector DBs](https://img.shields.io/badge/Vector_Databases-4B32C3?style=for-the-badge&logo=databricks&logoColor=white)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-0A66C2?style=for-the-badge&logo=checkmarx&logoColor=white)
+
+**💬 Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**⚙️ Backend & APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF5733?style=for-the-badge&logo=swagger&logoColor=white)
+
+**🎨 Frontend & Mobile**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**☁️ Cloud & Data**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
+![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![LINQ](https://img.shields.io/badge/LINQ-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**🧪 Testing & Ops**
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-5E2750?style=for-the-badge&logo=dotnet&logoColor=white)
+![NUnit](https://img.shields.io/badge/NUnit-22B14C?style=for-the-badge&logo=dotnet&logoColor=white)
+![Moq](https://img.shields.io/badge/Moq-6A1B9A?style=for-the-badge&logo=nuget&logoColor=white)
+![Observability](https://img.shields.io/badge/Observability-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 </div>
 
-### **Backend & API Development**
-- **PHP & Laravel** – Advanced framework mastery, RESTful API design, microservices
-- **Node.js Ecosystem** – Production expertise in Nest.js and Express.js
-- **C#** – Enterprise-grade application development
-- **API Architecture** – Robust GraphQL and REST API design & implementation
+---
 
-### **Frontend & Mobile**
-- **React Ecosystem** – Expert in React.js and Next.js
-- **Cross-Platform Mobile** – Performant iOS/Android apps with React Native
-- **Kotlin** – Native Android development
-- **Modern Web** – TypeScript, state management (Redux, Context), component-driven architecture
+## 🔭 What I'm Focused On
 
-### **Database & Infrastructure**
-- **SQL** – MySQL, MSSQL, PostgreSQL (query optimization, schema design)
-- **NoSQL** – MongoDB (document modeling, performance tuning)
-- **Database Strategy** – Replication, sharding, backup planning
-
-### **Technical Leadership & Process**
-- Team leadership for cross-functional squads (up to 8 developers)
-- System architecture planning & technology stack selection
-- Code review, testing automation, and CI/CD pipeline implementation
-- Requirement analysis and client expectation management
+| | |
+|---|---|
+| 🧠 **AI that ships** | RAG pipelines, document preprocessing, and AI-agent workflows that go from pilot to production |
+| ⚡ **Serverless at scale** | FastAPI + Lambda + API Gateway services that automate the boring stuff |
+| 🏗️ **Solid system design** | Clean REST APIs, smart integrations, and architecture that's easy to grow |
+| 🔐 **Secure by default** | Role-based access, metadata, and lineage controls for sensitive data |
+| 📈 **Measurable results** | Faster releases, fewer regressions, and dashboards that tell the real story |
 
 ---
 
-## 🚀 What I Deliver
-
-- **End-to-end development** of web and mobile applications
-- **Clean, scalable architecture** built for maintainability and growth
-- **Clear communication** and proactive partnership throughout the project lifecycle
-- **Leadership-grade code quality**, with attention to performance, security, and best practices
-
----
-
-## 📬 Let's Build Together
+## 📊 GitHub Stats
 
 <div align="center">
 
-I’m currently available for **meaningful freelance collaborations** and ready to contribute to your next project. Whether you need a complete MVP, a complex system overhaul, or a technical partner to guide development, let’s connect.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gitfullstacker&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gitfullstacker&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-*Open to discussions about short or long-term projects, technical consultations, and team leadership roles.*
+<img src="https://streak-stats.demolab.com?user=gitfullstacker&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+Always down to chat about **AI engineering, cloud architecture, or building something awesome together.**
+Got a cool project or a tough problem? Let's talk! 🚀
+
+![Profile Views](https://komarev.com/ghpvc/?username=gitfullstacker&color=2F81F7&style=flat-square&label=Profile+Views)
 
 </div>
