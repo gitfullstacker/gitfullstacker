@@ -102,8 +102,10 @@ I love taking messy, manual processes and turning them into clean APIs and autom
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gitfullstacker&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gitfullstacker&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gitfullstacker&theme=tokyonight" alt="Profile Details" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gitfullstacker&theme=tokyonight" alt="GitHub Stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gitfullstacker&theme=tokyonight" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=gitfullstacker&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
